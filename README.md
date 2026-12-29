@@ -27,7 +27,7 @@ I design and build web applications with React, Next.js and TypeScript, from cli
 
 <a href="https://snx-qarq90.vercel.app/"><img src="assets/snx.jpg" alt="SnX studio with a customized shirt" width="100%"></a>
 
-A 3D clothing customizer. Pick a shirt, shoes, pants or a cap, color it, place images, text or AI-generated art on it, and turn it around in 3D. Designs save to an account, export as an image or 3D file, and can be added to a cart priced in rupees.
+Customize shirts, shoes, pants and caps in 3D. Color them, add images, text or AI-generated art, then save the design, export it as an image or 3D file, or add it to a cart.
 
 Next.js, React, Three.js, React Three Fiber, Tailwind CSS, shadcn/ui, Neon PostgreSQL
 
@@ -42,7 +42,7 @@ Next.js, React, Three.js, React Three Fiber, Tailwind CSS, shadcn/ui, Neon Postg
 
 <a href="https://houseofcards.vercel.app/"><img src="https://github.com/user-attachments/assets/e5500483-ba0c-4b38-abe7-6b5165d9ad7a" alt="House of Cards main menu" width="100%"></a>
 
-A strategy card game played with a custom 100-card deck. Race up to three bots to empty your deck without pushing the running total over the limit, using special cards to turn a round. It also includes a simulation mode.
+A strategy card game with a custom 100-card deck. Race up to three bots to empty your deck without pushing the running total over the limit. Includes a simulation mode.
 
 Python, Flask, JavaScript, Tailwind CSS
 
@@ -59,7 +59,7 @@ Python, Flask, JavaScript, Tailwind CSS
 
 <a href="https://ichor-one.vercel.app/compatibility"><img src="assets/haema.jpg" alt="Haema blood group compatibility page" width="100%"></a>
 
-Haema connects donors, patients and blood banks. People can check whether they're eligible to donate, explore blood group compatibility and find blood banks, while staff work from a separate admin app. It's a TypeScript monorepo with web, mobile and API projects sharing one set of domain rules, and is in active development.
+Connects donors, patients and blood banks. Check your eligibility to donate, explore blood group compatibility and find blood banks, with a separate admin app for staff. In active development.
 
 Next.js, React Native (Expo), Express, TypeScript, Tailwind CSS, Drizzle ORM, Neon PostgreSQL, Clerk
 
@@ -74,7 +74,7 @@ Next.js, React Native (Expo), Express, TypeScript, Tailwind CSS, Drizzle ORM, Ne
 
 <a href="https://dawg-qarq90.vercel.app/"><img src="assets/dawg.jpg" alt="Dawg home page" width="100%"></a>
 
-A place to find games and keep track of them. Browse by genre, platform, store or release date, open a game for its screenshots, system requirements and reviews, and save the ones you want, like or own to your account.
+Find games by genre, platform, store or release date, see their screenshots, system requirements and reviews, and keep track of the ones you want, like or own.
 
 Next.js, React, Zustand, Neon PostgreSQL, RAWG API
 
@@ -91,7 +91,7 @@ Next.js, React, Zustand, Neon PostgreSQL, RAWG API
 
 <a href="https://tile-tailor-sa.vercel.app/"><img src="https://raw.githubusercontent.com/qarq90/tile-tailor/main/image.png" alt="Tile Tailor home page" width="100%"></a>
 
-A business website built for a client in Saudi Arabia offering gypsum ceilings, flooring, tiling and renovation. It presents their services and completed projects in English and Arabic, with right-to-left support.
+A client website for a Saudi Arabian business offering gypsum ceilings, flooring, tiling and renovation. Shows its services and past projects in English and Arabic, with right-to-left support.
 
 Next.js, React, TypeScript, Tailwind CSS, Zustand
 
@@ -106,7 +106,7 @@ Next.js, React, TypeScript, Tailwind CSS, Zustand
 
 <a href="https://print-hub-speed.vercel.app/"><img src="https://github.com/user-attachments/assets/8edeb19d-8e4f-486b-a1d5-12ebf40b69a2" alt="Printhub home page" width="100%"></a>
 
-A full-stack print shop management system deployed in a college. Students upload documents, configure print jobs, see the cost and order stationery, while shopkeepers and admins manage the queue from their own dashboards.
+Print shop management deployed in a college. Students upload documents, set up print jobs, see the cost and order stationery, while shopkeepers and admins manage the queue.
 
 Next.js, React, TypeScript, Tailwind CSS, Clerk, Neon PostgreSQL, Supabase, Razorpay
 
@@ -123,7 +123,7 @@ Next.js, React, TypeScript, Tailwind CSS, Clerk, Neon PostgreSQL, Supabase, Razo
 
 <a href="https://snapsh0ts.vercel.app/"><img src="assets/snapsh0ts.png" alt="SnapSh0ts home page" width="100%"></a>
 
-A web app for discovering, collecting and downloading photos and videos, with a single search across both and light and dark themes.
+Discover, collect and download photos and videos, with a single search across both and light and dark themes.
 
 Next.js, React
 

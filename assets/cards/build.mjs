@@ -4,6 +4,7 @@
 import {readFileSync, writeFileSync} from 'node:fs'
 
 const projects = [
+	{id: 'tipu', name: 'Tipu', site: 'https://abdurrahmanqureshi.vercel.app/', source: 'https://github.com/qarq90/tipu', text: 'Personal portfolio styled as a classified dossier from the CIA (Creative Interface Agency) on an agent codenamed qarq90. Built with Next.js, React, TypeScript and Tailwind CSS.'},
 	{id: 'snx', name: 'SnX', site: 'https://snx-qarq90.vercel.app/', source: 'https://github.com/qarq90/project_snx', text: 'Customize shirts, shoes, pants and caps in 3D. Color them, add images or text, then save the design, export it as an image or 3D file, or add it to a cart.'},
 	{id: 'house-of-cards', name: 'House of Cards', site: 'https://houseofcards.vercel.app/', source: 'https://github.com/qarq90/house-of-cards', text: 'A strategy card game with a custom 100-card deck. Race up to three bots to empty your deck without pushing the running total over the limit. Includes a simulation mode.'},
 	{id: 'haema', name: 'Haema', site: 'https://ichor-one.vercel.app/compatibility', source: 'https://github.com/qarq90/ichor', text: 'Connects donors, patients and blood banks. Check your eligibility to donate, explore blood group compatibility and find blood banks, with a separate admin app for staff. In active development.'},

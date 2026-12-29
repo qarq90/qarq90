@@ -1,6 +1,6 @@
 # Abdurrahman Qureshi
 
-I design and build web applications with React, Next.js and TypeScript, from client business sites to full-stack platforms with authentication, payments and databases.
+I design and build digital products that are thoughtful, reliable and easy to use.
 
 [Portfolio](https://abdurrahmanqureshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdurrahman-qureshi-0b16932b3/) · [Email](mailto:tipuqureshi@proton.me)
 

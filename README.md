@@ -1,7 +1,5 @@
 # Abdurrahman Qureshi
 
-**Front-end focused web developer** from Mumbai, India, studying Information Technology at M.H. Saboo Siddik College of Engineering.
-
 I design and build web applications with React, Next.js and TypeScript, from client business sites to full-stack platforms with authentication, payments and databases.
 
 [Portfolio](https://abdurrahmanqureshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdurrahman-qureshi-0b16932b3/) · [Email](mailto:tipuqureshi@proton.me)

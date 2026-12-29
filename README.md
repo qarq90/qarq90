@@ -1,75 +1,21 @@
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
+# Abdurrahman Qureshi
 
-__________________________________________________________________________
+**Front-end focused web developer** from Mumbai, India, studying Information Technology at M.H. Saboo Siddik College of Engineering.
 
-# <p align="center">❓ 404 Profile Not Found ❗</p>
-__________________________________________________________________________
+I design and build web applications with React, Next.js and TypeScript, from client business sites to full-stack platforms with authentication, payments and databases.
 
+[Portfolio](https://abdurrahmanqureshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdurrahman-qureshi-0b16932b3/) · [Email](mailto:scythethroughtheheart05@gmail.com)
 
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
-<br />
+## Tech Stack
 
-#                         just kidding......
-#                         https://abdurrahmanqureshi.vercel.app/
+| Area | Tools |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Python |
+| Front end | React, Next.js, Tailwind CSS, Three.js |
+| Back end and data | Flask, PostgreSQL (Neon), MongoDB, Supabase |
+| Services | Clerk, Razorpay, Vercel |
 
-## Some random puns I made along the way...
-- 🌹 Roses are #FF0000, 🌺 violets are #0000FF, unexpected '{' on line 32.
-- My code has more 🐞 bugs than a 🌳 forest 🌳 in springtime.
-- I code therefore I am... frequently confused.
-- I think the 🟥 Red Army 🟥 was right, because it's OUR code.
-
-## ℹ️ About Me 
-- 😉 Formally called "Abdurrahman Qureshi".
-- 🐞 Professional Bug Developer.
-- ↩ Ctrl-Z enthusiast, because life needs an undo button.
-- 🏛 My debugging skills are so bad, I could investigate a political scandal in binary.
-
-## 🚀 Projects 
-Here are some projects I've worked on:
-
-<br/>
-
-## 🖨️ Printhub - Nobody prints it better (https://print-hub-speed.vercel.app/)
-
-A modern web app for queueing, uploading, and managing print jobs and orders seamlessly.
-
-<br/>
-
-<img width="1846" height="980" alt="image" src="https://github.com/user-attachments/assets/8edeb19d-8e4f-486b-a1d5-12ebf40b69a2" />
-
-<br/>
-
-## 🎮 DAWG - Gaming hub with diverse collection (https://dawg-qarq90.vercel.app/)
-
-DAWG is the ultimate gaming hub with a vast collection across genres like action, adventure, and role-playing. Dive into detailed game pages for descriptions, ratings, screenshots, and system requirements.
-
-<br/>
-
-![image](https://github.com/qarq90/qarq90/assets/124421417/6f88c8b6-03d6-4190-ae8d-10d3eea23419)
-
-<br/>
+# Featured Projects
 
 ## 👖 SnX - 3D Outfit Customizer (https://snx-qarq90.vercel.app/)
 
@@ -81,37 +27,78 @@ SnX is an innovative 3D outfit customization platform that redefines online fash
 
 <br />
 
-## 📸 SnapShots - Media Finder (https://snapshots-qarq90.vercel.app/)
+## 🃏 House of Cards - Strategic Card Game (https://houseofcards.vercel.app/)
 
-Snapshots is a modern web app for managing images and videos. It lets users easily create, view, and delete multimedia collections, making it ideal for organizing personal or professional media.
+A strategy card game played with a custom 100-card deck. Race up to three bots to empty your deck without pushing the running total over the limit, using special cards to turn a round. It also includes a simulation mode.
 
-<br />
-
-![image](https://github.com/user-attachments/assets/6be8de4b-c6b6-4fc4-8fa8-7eb9a0201224)
-
-<br />
-
-## 📋 Priority Pro - An Over the top todo List (https://an-over-the-top-todo-list-qarq90.vercel.app/)
-
-Experience the ultimate in task management with our cutting-edge to-do list application. Seamlessly integrated with a powerful database, our platform offers unparalleled efficiency and organization for your daily tasks.
+**Built with:** Python, Flask, JavaScript, Tailwind CSS  
+**Source:** https://github.com/qarq90/house-of-cards
 
 <br />
 
-![image](https://github.com/qarq90/an_over_the_top_todo_list/assets/124421417/d2cee9e7-9efc-4fee-b573-e0acea1c5cca)
+![House of Cards main menu](https://github.com/user-attachments/assets/e5500483-ba0c-4b38-abe7-6b5165d9ad7a)
 
 <br />
 
-## 🌟 Contributions 
-- Collaborated to create a real time chap app: https://github.com/oaish/Servlet
-- Completed: https://github.com/SpectreScythe/SnX
+## 🩸 Haema - Blood Donation Platform (https://haema-ruby.vercel.app/)
 
-## 🎉 Fun Facts 
-- Coffee >>> Tea
-- Horror Games Enthusiast 🎮
+Haema connects donors, patients, hospitals and blood banks in one application. It covers eligibility screening, donation appointments, blood requests, inventory by blood group and donation camps.
 
-## 🔗 Let's Connect! 
-- Mail me: scythethroughtheheart05@gmail.com
-- Linkedin: https://www.linkedin.com/in/abdurrahman-qureshi-0b16932b3/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BthBtqosvTSuAxYeOyCjLFg%3D%3D 
-- Twitter: https://twitter.com/Abdurra05461066/status/1676955110184984576?s=20
+**Built with:** Next.js, React, TypeScript, Tailwind CSS, Clerk, Neon PostgreSQL  
+**Source:** https://github.com/qarq90/haema
 
-Feel free to explore my repositories and reach out to collaborate on interesting projects!
+<br />
+
+![Haema home page](assets/haema.png)
+
+<br />
+
+## 🏗️ Tile Tailor - Interior Decoration Business Site (https://tile-tailor-sa.vercel.app/)
+
+A business website built for a client in Saudi Arabia offering gypsum ceilings, flooring, tiling and renovation. It presents their services and completed projects in English and Arabic, with right-to-left support.
+
+**Built with:** Next.js, React, TypeScript, Tailwind CSS, Zustand  
+**Source:** https://github.com/qarq90/tile-tailor
+
+<br />
+
+![Tile Tailor home page](https://raw.githubusercontent.com/qarq90/tile-tailor/main/image.png)
+
+<br />
+
+## 🖨️ Printhub - Print Shop Management (https://print-hub-speed.vercel.app/)
+
+A full-stack print shop management system deployed in a college. Students upload documents, configure print jobs, see the cost and order stationery, while shopkeepers and admins manage the queue from their own dashboards.
+
+**Built with:** Next.js, React, TypeScript, Tailwind CSS, Clerk, Neon PostgreSQL, Supabase, Razorpay  
+**Source:** https://github.com/qarq90/print-hub
+
+<br />
+
+![Printhub home page](https://github.com/user-attachments/assets/8edeb19d-8e4f-486b-a1d5-12ebf40b69a2)
+
+<br />
+
+## 📸 SnapSh0ts - Media Finder (https://snapsh0ts.vercel.app/)
+
+A web app for discovering, collecting and downloading photos and videos, with a single search across both and light and dark themes.
+
+**Built with:** Next.js, React
+
+<br />
+
+![SnapSh0ts home page](assets/snapsh0ts.png)
+
+<br />
+
+# Collaboration
+
+- [Servlet](https://github.com/oaish/Servlet): a real-time chat app built with [@oaish](https://github.com/oaish)
+
+# Contact
+
+I'm open to collaborating on interesting projects.
+
+- **Email:** [scythethroughtheheart05@gmail.com](mailto:scythethroughtheheart05@gmail.com)
+- **LinkedIn:** [abdurrahman-qureshi](https://www.linkedin.com/in/abdurrahman-qureshi-0b16932b3/)
+- **Twitter:** [@Abdurra05461066](https://twitter.com/Abdurra05461066)

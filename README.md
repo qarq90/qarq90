@@ -27,7 +27,7 @@ I design and build web applications with React, Next.js and TypeScript, from cli
 
 <a href="https://snx-qarq90.vercel.app/"><img src="assets/snx.jpg" alt="SnX studio with a customized shirt" width="100%"></a>
 
-Customize shirts, shoes, pants and caps in 3D. Color them, add images, text or AI-generated art, then save the design, export it as an image or 3D file, or add it to a cart.
+Customize shirts, shoes, pants and caps in 3D. Color them, add images or text, then save the design, export it as an image or 3D file, or add it to a cart.
 
 Next.js, React, Three.js, React Three Fiber, Tailwind CSS, shadcn/ui, Neon PostgreSQL
 

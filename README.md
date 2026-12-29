@@ -6,15 +6,6 @@ I design and build web applications with React, Next.js and TypeScript, from cli
 
 [Portfolio](https://abdurrahmanqureshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdurrahman-qureshi-0b16932b3/) · [Email](mailto:tipuqureshi@proton.me)
 
-## Tech Stack
-
-| Area | Tools |
-| --- | --- |
-| Languages | TypeScript, JavaScript, Python |
-| Front end | React, Next.js, Tailwind CSS, Three.js |
-| Back end and data | Flask, PostgreSQL (Neon), MongoDB, Supabase |
-| Services | Clerk, Razorpay, Vercel |
-
 # Featured Projects
 
 <p><a href="https://snx-qarq90.vercel.app/"><img src="assets/snx.jpg" alt="SnX screenshot" width="47%"><img src="assets/cards/gap.svg" alt="" width="5%"></a><a href="https://houseofcards.vercel.app/"><img src="assets/house-of-cards.jpg" alt="House of Cards screenshot" width="47%"></a><br>

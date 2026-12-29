@@ -37,13 +37,13 @@ const save = (name, width, height, draw) => {
 const picture = (name, alt, width) =>
 	`<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/${name}-dark.svg"><img src="assets/cards/${name}-light.svg" alt="${escape(alt)}" width="${width}"></picture>`
 
-// Each column is 48.5% wide with a 2% gap. There must be no spaces between
+// Each column is 47% wide with a 5% gap. There must be no spaces between
 // the images, or they no longer fit on one line.
-const gap = '<img src="assets/cards/gap.svg" alt="" width="2%">'
+const gap = '<img src="assets/cards/gap.svg" alt="" width="5%">'
 writeFileSync(new URL('assets/cards/gap.svg', root), '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 1" width="20" height="1"/>\n')
 
 for (const [name, label, width] of [['live-site', 'Live site', 100], ['source', 'Source', 380]]) {
-	save(name, width, 34, ({link}) => `<text y="22" fill="${link}" text-decoration="underline">${label}</text>`)
+	save(name, width, 80, ({link}) => `<text y="28" fill="${link}" text-decoration="underline">${label}</text>`)
 }
 
 let html = ''
@@ -52,17 +52,17 @@ for (let i = 0; i < projects.length; i += 2) {
 	const lines = Math.max(...pair.map((project) => wrap(project.text).length))
 	for (const {id, name, subtitle, text} of pair) {
 		if (text.length > 200) throw new Error(`${name}: ${text.length} characters`)
-		save(id, 480, 104 + (lines - 1) * 28 + 14, (color) =>
-			`<text y="34" font-size="26" font-weight="600" fill="${color.link}">${escape(name)}</text>` +
-			`<text y="66" font-weight="600" fill="${color.text}">${escape(subtitle)}</text>` +
-			wrap(text).map((line, n) => `<text y="${104 + n * 28}" fill="${color.text}">${escape(line)}</text>`).join(''))
+		save(id, 480, 118 + (lines - 1) * 28 + 14, (color) =>
+			`<text y="48" font-size="26" font-weight="600" fill="${color.link}">${escape(name)}</text>` +
+			`<text y="80" font-weight="600" fill="${color.text}">${escape(subtitle)}</text>` +
+			wrap(text).map((line, n) => `<text y="${118 + n * 28}" fill="${color.text}">${escape(line)}</text>`).join(''))
 	}
 	const row = (cell) => pair.map((project, n) => cell(project, n === 0 && pair.length > 1 ? gap : '')).join('')
 	html += '<p>' + [
-		row(({id, name, site}, end) => `<a href="${site}"><img src="assets/${id}.jpg" alt="${name} screenshot" width="48.5%">${end}</a>`),
-		row(({id, name, subtitle, site, text}, end) => `<a href="${site}">${picture(id, `${name}: ${subtitle}. ${text}`, '48.5%')}${end}</a>`),
-		row(({name, site, source}, end) => `<a href="${site}">${picture('live-site', `${name} live site`, '10.1%')}</a>` +
-			(source ? `<a href="${source}">${picture('source', `${name} source`, '38.4%')}${end}</a>` : '')),
+		row(({id, name, site}, end) => `<a href="${site}"><img src="assets/${id}.jpg" alt="${name} screenshot" width="47%">${end}</a>`),
+		row(({id, name, subtitle, site, text}, end) => `<a href="${site}">${picture(id, `${name}: ${subtitle}. ${text}`, '47%')}${end}</a>`),
+		row(({name, site, source}, end) => `<a href="${site}">${picture('live-site', `${name} live site`, '9.79%')}</a>` +
+			(source ? `<a href="${source}">${picture('source', `${name} source`, '37.21%')}${end}</a>` : '')),
 	].join('<br>\n') + '</p>\n\n'
 }
 

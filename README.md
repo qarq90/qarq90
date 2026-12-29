@@ -40,16 +40,16 @@ A strategy card game played with a custom 100-card deck. Race up to three bots t
 
 <br />
 
-## 🩸 Haema - Blood Donation Platform (https://haema-ruby.vercel.app/)
+## 🩸 Haema - Blood Management Platform (https://ichor-one.vercel.app/compatibility)
 
-Haema connects donors, patients, hospitals and blood banks in one application. It covers eligibility screening, donation appointments, blood requests, inventory by blood group and donation camps.
+Haema connects donors, patients and blood banks. People can check whether they're eligible to donate, explore blood group compatibility and find blood banks, while staff work from a separate admin app. It's a TypeScript monorepo with web, mobile and API projects sharing one set of domain rules, and is in active development.
 
-**Built with:** Next.js, React, TypeScript, Tailwind CSS, Clerk, Neon PostgreSQL  
-**Source:** https://github.com/qarq90/haema
+**Built with:** Next.js, React Native (Expo), Express, TypeScript, Tailwind CSS, Drizzle ORM, Neon PostgreSQL, Clerk  
+**Source:** https://github.com/qarq90/ichor
 
 <br />
 
-![Haema home page](assets/haema.png)
+![Haema blood group compatibility page](assets/haema.jpg)
 
 <br />
 

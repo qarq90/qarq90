@@ -4,7 +4,7 @@
 
 I design and build web applications with React, Next.js and TypeScript, from client business sites to full-stack platforms with authentication, payments and databases.
 
-[Portfolio](https://abdurrahmanqureshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdurrahman-qureshi-0b16932b3/) · [Email](mailto:scythethroughtheheart05@gmail.com)
+[Portfolio](https://abdurrahmanqureshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdurrahman-qureshi-0b16932b3/) · [Email](mailto:tipuqureshi@proton.me)
 
 ## Tech Stack
 
@@ -17,7 +17,7 @@ I design and build web applications with React, Next.js and TypeScript, from cli
 
 # Featured Projects
 
-## 👖 SnX - 3D Outfit Customizer (https://snx-qarq90.vercel.app/)
+## SnX - 3D Outfit Customizer (https://snx-qarq90.vercel.app/)
 
 A 3D clothing customizer. Pick a shirt, shoes, pants or a cap, color it, place images, text or AI-generated art on it, and turn it around in 3D. Designs save to an account, export as an image or 3D file, and can be added to a cart priced in rupees.
 
@@ -30,7 +30,7 @@ A 3D clothing customizer. Pick a shirt, shoes, pants or a cap, color it, place i
 
 <br />
 
-## 🃏 House of Cards - Strategic Card Game (https://houseofcards.vercel.app/)
+## House of Cards - Strategic Card Game (https://houseofcards.vercel.app/)
 
 A strategy card game played with a custom 100-card deck. Race up to three bots to empty your deck without pushing the running total over the limit, using special cards to turn a round. It also includes a simulation mode.
 
@@ -43,7 +43,7 @@ A strategy card game played with a custom 100-card deck. Race up to three bots t
 
 <br />
 
-## 🩸 Haema - Blood Management Platform (https://ichor-one.vercel.app/compatibility)
+## Haema - Blood Management Platform (https://ichor-one.vercel.app/compatibility)
 
 Haema connects donors, patients and blood banks. People can check whether they're eligible to donate, explore blood group compatibility and find blood banks, while staff work from a separate admin app. It's a TypeScript monorepo with web, mobile and API projects sharing one set of domain rules, and is in active development.
 
@@ -56,7 +56,20 @@ Haema connects donors, patients and blood banks. People can check whether they'r
 
 <br />
 
-## 🏗️ Tile Tailor - Interior Decoration Business Site (https://tile-tailor-sa.vercel.app/)
+## Dawg - Video Game Discovery (https://dawg-qarq90.vercel.app/)
+
+A place to find games and keep track of them. Browse by genre, platform, store or release date, open a game for its screenshots, system requirements and reviews, and save the ones you want, like or own to your account.
+
+**Built with:** Next.js, React, Zustand, Neon PostgreSQL, RAWG API  
+**Source:** https://github.com/qarq90/project_dawg
+
+<br />
+
+![Dawg home page](assets/dawg.jpg)
+
+<br />
+
+## Tile Tailor - Interior Decoration Business Site (https://tile-tailor-sa.vercel.app/)
 
 A business website built for a client in Saudi Arabia offering gypsum ceilings, flooring, tiling and renovation. It presents their services and completed projects in English and Arabic, with right-to-left support.
 
@@ -69,7 +82,7 @@ A business website built for a client in Saudi Arabia offering gypsum ceilings, 
 
 <br />
 
-## 🖨️ Printhub - Print Shop Management (https://print-hub-speed.vercel.app/)
+## Printhub - Print Shop Management (https://print-hub-speed.vercel.app/)
 
 A full-stack print shop management system deployed in a college. Students upload documents, configure print jobs, see the cost and order stationery, while shopkeepers and admins manage the queue from their own dashboards.
 
@@ -82,7 +95,7 @@ A full-stack print shop management system deployed in a college. Students upload
 
 <br />
 
-## 📸 SnapSh0ts - Media Finder (https://snapsh0ts.vercel.app/)
+## SnapSh0ts - Media Finder (https://snapsh0ts.vercel.app/)
 
 A web app for discovering, collecting and downloading photos and videos, with a single search across both and light and dark themes.
 
@@ -102,6 +115,6 @@ A web app for discovering, collecting and downloading photos and videos, with a 
 
 I'm open to collaborating on interesting projects.
 
-- **Email:** [scythethroughtheheart05@gmail.com](mailto:scythethroughtheheart05@gmail.com)
+- **Email:** [tipuqureshi@proton.me](mailto:tipuqureshi@proton.me)
 - **LinkedIn:** [abdurrahman-qureshi](https://www.linkedin.com/in/abdurrahman-qureshi-0b16932b3/)
 - **Twitter:** [@Abdurra05461066](https://twitter.com/Abdurra05461066)

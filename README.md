@@ -1,6 +1,6 @@
 # Abdurrahman Qureshi
 
-I design and build digital products that are thoughtful, reliable and easy to use.
+I turn ideas into well-crafted digital experiences.
 
 [Portfolio](https://abdurrahmanqureshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdurrahman-qureshi-0b16932b3/) · [Email](mailto:tipuqureshi@proton.me)
 

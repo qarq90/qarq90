@@ -19,11 +19,14 @@ I design and build web applications with React, Next.js and TypeScript, from cli
 
 ## 👖 SnX - 3D Outfit Customizer (https://snx-qarq90.vercel.app/)
 
-SnX is an innovative 3D outfit customization platform that redefines online fashion exploration and personal style creation.
+A 3D clothing customizer. Pick a shirt, shoes, pants or a cap, color it, place images, text or AI-generated art on it, and turn it around in 3D. Designs save to an account, export as an image or 3D file, and can be added to a cart priced in rupees.
+
+**Built with:** Next.js, React, Three.js, React Three Fiber, Tailwind CSS, shadcn/ui, Neon PostgreSQL  
+**Source:** https://github.com/qarq90/project_snx
 
 <br />
 
-![image](https://github.com/qarq90/qarq90/assets/124421417/990ab9f0-9666-4504-bf41-391eb2320075)
+![SnX studio with a customized shirt](assets/snx.jpg)
 
 <br />
 

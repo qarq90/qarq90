@@ -6,6 +6,11 @@ I design and build web applications with React, Next.js and TypeScript, from cli
 
 [Portfolio](https://abdurrahmanqureshi.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdurrahman-qureshi-0b16932b3/) · [Email](mailto:tipuqureshi@proton.me)
 
+# Some random puns I made along the way...
+
+- I code therefore I am... frequently confused.
+- I think the Red Army was right, because it's OUR code.
+
 # Featured Projects
 
 <p><a href="https://snx-qarq90.vercel.app/"><img src="assets/snx.jpg" alt="SnX screenshot" width="47%"><img src="assets/cards/gap.svg" alt="" width="5%"></a><a href="https://houseofcards.vercel.app/"><img src="assets/house-of-cards.jpg" alt="House of Cards screenshot" width="47%"></a><br>

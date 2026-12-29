@@ -29,8 +29,6 @@ I design and build web applications with React, Next.js and TypeScript, from cli
 
 Customize shirts, shoes, pants and caps in 3D. Color them, add images or text, then save the design, export it as an image or 3D file, or add it to a cart.
 
-Next.js, React, Three.js, React Three Fiber, Tailwind CSS, shadcn/ui, Neon PostgreSQL
-
 [Live site](https://snx-qarq90.vercel.app/) · [Source](https://github.com/qarq90/project_snx)
 
 </td>
@@ -43,8 +41,6 @@ Next.js, React, Three.js, React Three Fiber, Tailwind CSS, shadcn/ui, Neon Postg
 <a href="https://houseofcards.vercel.app/"><img src="https://github.com/user-attachments/assets/e5500483-ba0c-4b38-abe7-6b5165d9ad7a" alt="House of Cards main menu" width="100%"></a>
 
 A strategy card game with a custom 100-card deck. Race up to three bots to empty your deck without pushing the running total over the limit. Includes a simulation mode.
-
-Python, Flask, JavaScript, Tailwind CSS
 
 [Live site](https://houseofcards.vercel.app/) · [Source](https://github.com/qarq90/house-of-cards)
 
@@ -61,8 +57,6 @@ Python, Flask, JavaScript, Tailwind CSS
 
 Connects donors, patients and blood banks. Check your eligibility to donate, explore blood group compatibility and find blood banks, with a separate admin app for staff. In active development.
 
-Next.js, React Native (Expo), Express, TypeScript, Tailwind CSS, Drizzle ORM, Neon PostgreSQL, Clerk
-
 [Live site](https://ichor-one.vercel.app/compatibility) · [Source](https://github.com/qarq90/ichor)
 
 </td>
@@ -75,8 +69,6 @@ Next.js, React Native (Expo), Express, TypeScript, Tailwind CSS, Drizzle ORM, Ne
 <a href="https://dawg-qarq90.vercel.app/"><img src="assets/dawg.jpg" alt="Dawg home page" width="100%"></a>
 
 Find games by genre, platform, store or release date, see their screenshots, system requirements and reviews, and keep track of the ones you want, like or own.
-
-Next.js, React, Zustand, Neon PostgreSQL, RAWG API
 
 [Live site](https://dawg-qarq90.vercel.app/) · [Source](https://github.com/qarq90/project_dawg)
 
@@ -93,8 +85,6 @@ Next.js, React, Zustand, Neon PostgreSQL, RAWG API
 
 A client website for a Saudi Arabian business offering gypsum ceilings, flooring, tiling and renovation. Shows its services and past projects in English and Arabic, with right-to-left support.
 
-Next.js, React, TypeScript, Tailwind CSS, Zustand
-
 [Live site](https://tile-tailor-sa.vercel.app/) · [Source](https://github.com/qarq90/tile-tailor)
 
 </td>
@@ -107,8 +97,6 @@ Next.js, React, TypeScript, Tailwind CSS, Zustand
 <a href="https://print-hub-speed.vercel.app/"><img src="https://github.com/user-attachments/assets/8edeb19d-8e4f-486b-a1d5-12ebf40b69a2" alt="Printhub home page" width="100%"></a>
 
 Print shop management deployed in a college. Students upload documents, set up print jobs, see the cost and order stationery, while shopkeepers and admins manage the queue.
-
-Next.js, React, TypeScript, Tailwind CSS, Clerk, Neon PostgreSQL, Supabase, Razorpay
 
 [Live site](https://print-hub-speed.vercel.app/) · [Source](https://github.com/qarq90/print-hub)
 
@@ -124,8 +112,6 @@ Next.js, React, TypeScript, Tailwind CSS, Clerk, Neon PostgreSQL, Supabase, Razo
 <a href="https://snapsh0ts.vercel.app/"><img src="assets/snapsh0ts.png" alt="SnapSh0ts home page" width="100%"></a>
 
 Discover, collect and download photos and videos, with a single search across both and light and dark themes.
-
-Next.js, React
 
 [Live site](https://snapsh0ts.vercel.app/)
 

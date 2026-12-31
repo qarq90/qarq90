@@ -11,7 +11,7 @@ const projects = [
 	{id: 'dawg', name: 'Dawg', site: 'https://dawg-qarq90.vercel.app/', source: 'https://github.com/qarq90/project_dawg', text: 'A reverse engineering project of the RAWG API. Find games by genre, platform, store or release date, see their details and reviews, and keep track of the ones you want, like or own.'},
 	{id: 'tile-tailor', name: 'Tile Tailor', site: 'https://tile-tailor-sa.vercel.app/', source: 'https://github.com/qarq90/tile-tailor', text: 'A client website for a Saudi Arabian business offering gypsum ceilings, flooring, tiling and renovation. Shows its services and past projects in English and Arabic, with right-to-left support.'},
 	{id: 'printhub', name: 'Printhub', site: 'https://print-hub-speed.vercel.app/', source: 'https://github.com/qarq90/print-hub', text: 'Print shop management deployed in a college. Students upload documents, set up print jobs, see the cost and order stationery, while shopkeepers and admins manage the queue.'},
-	{id: 'snapsh0ts', name: 'SnapSh0ts', site: 'https://snapsh0ts.vercel.app/', text: 'Discover, collect and download photos and videos, with a single search across both and light and dark themes.'},
+	{id: 'snapsh0ts', name: 'SnapSh0ts', site: 'https://snapsh0ts.vercel.app/', text: 'Discover, collect and download stock photos and videos. Search by word or color, save favorites, albums and tapes, edit photos and make collages, in a magazine layout that also fits phones.'},
 	{id: 'examhub', name: 'ExamHub', source: 'https://github.com/qarq90/examhub', text: 'Students take multiple-choice tests, review their answers, compare scores on a leaderboard and open course materials, while admins create and manage the tests.'},
 ]
 
